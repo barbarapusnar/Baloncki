@@ -1,0 +1,22 @@
+<Window x:Class="Baloncki.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Balončki" Width="800" Height="600">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="60"/>
+        </Grid.RowDefinitions>
+
+        <!-- Nebo, po katerem letijo balončki -->
+        <Canvas x:Name="nebo" Grid.Row="0" Background="LightSkyBlue" ClipToBounds="True"/>
+
+        <!-- Spodnja vrstica z gumbom in rezultatom -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" VerticalAlignment="Center">
+            <Button x:Name="btnStart" Content="Start" Width="100" Height="36"
+                    Margin="12,0" FontSize="16" Click="btnStart_Click"/>
+            <TextBlock x:Name="txtRezultat" Text="Klikni Start in poči vse balončke."
+                       FontSize="18" VerticalAlignment="Center"/>
+        </StackPanel>
+    </Grid>
+</Window>
